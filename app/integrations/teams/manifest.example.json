@@ -1,0 +1,31 @@
+{
+  "manifestVersion": "1.17",
+  "version": "1.0.0",
+  "id": "${TEAMS_APP_ID}",
+  "packageName": "com.example.meetingagent",
+  "developer": {
+    "name": "Your Team",
+    "websiteUrl": "https://example.com",
+    "privacyUrl": "https://example.com/privacy",
+    "termsOfUseUrl": "https://example.com/terms"
+  },
+  "name": {
+    "short": "Meeting Agent",
+    "full": "Meeting Agent"
+  },
+  "description": {
+    "short": "AI meeting assistant",
+    "full": "Analyzes meeting transcripts and assists with action items."
+  },
+  "bots": [
+    {
+      "botId": "${BOT_APP_ID}",
+      "scopes": ["personal", "groupchat", "team"],
+      "supportsFiles": false,
+      "supportsCalling": true,
+      "supportsVideo": true
+    }
+  ],
+  "permissions": ["identity", "messageTeamMembers"],
+  "validDomains": []
+}
